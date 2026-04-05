@@ -177,9 +177,6 @@ export default function CountdownPage() {
 
         <div className="center">
           <h1 className="h1" style={{ marginBottom: 6 }}>ESC Countdown</h1>
-          <p style={{ fontWeight: 800, color: "#444", marginTop: 0 }}>
-            Du musst dich noch etwas gedulden. der ESC startet in:
-          </p>
 
           <div className="countGrid">
             <div className="timeCard">
