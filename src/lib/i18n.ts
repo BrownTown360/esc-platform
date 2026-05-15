@@ -32,19 +32,19 @@ export const texts = {
       subtitle: "Profil auswählen",
     },
     vote: {
-      noStartOrder: "Startreihenfolge ist noch nicht gesetzt. Admin muss zuerst 26 Startplätze vergeben.",
+      noStartOrder: "Startreihenfolge ist noch nicht gesetzt. Admin muss zuerst 25 Startplätze vergeben.",
       autosaved: "✅ Autosaved",
       autosaving: "Autosave...",
       saveError: "Fehler",
     },
     admin: {
       title: "Admin",
-      startOrderIntro: "Startreihenfolge vergeben (1–26). Nicht qualifizierte Länder leer lassen.",
+      startOrderIntro: "Startreihenfolge vergeben (1–25). Nicht qualifizierte Länder leer lassen.",
       saveStartOrder: "Startreihenfolge speichern",
       enterResults: "Endplatzierungen eingeben",
       openOverview: "Auswertung",
       pinSet: "✅ PIN gesetzt (wird serverseitig geprüft bei Aktionen).",
-      startOrderErrorRange: "Startnummern müssen 1..26 sein.",
+      startOrderErrorRange: "Startnummern müssen 1..25 sein.",
       startOrderErrorDuplicate: "Doppelte Startnummern gefunden.",
       startOrderSaved: "✅ Startreihenfolge gespeichert",
       resetDone: "✅ Reset durchgeführt",
@@ -53,14 +53,14 @@ export const texts = {
     results: {
       title: "Endplatzierungen",
       incompleteStartOrder: "Startreihenfolge ist nicht vollständig gesetzt. Bitte zuerst im Admin setzen.",
-      enterAllRanks: "Bitte für alle 26 Finalisten einen Rang setzen.",
+      enterAllRanks: "Bitte für alle 25 Finalisten einen Rang setzen.",
       ranksSaved: "✅ Endplatzierungen gespeichert",
       toOverview: "Zur Auswertung",
       finalsCount: "Finalisten"
     },
     overview: {
       title: "Auswertung",
-      startOrderMissing: "❌ Startreihenfolge noch nicht vollständig gesetzt (26 erforderlich).",
+      startOrderMissing: "❌ Startreihenfolge noch nicht vollständig gesetzt (25 erforderlich).",
       ranksMissing: "❌ Endplatzierungen noch nicht vollständig eingegeben.",
       scoreExplainer: "Score = Summe |Tipp (1–3) – ESC-Punkte (3/2/1)|. Kleinster Score gewinnt.",
       toVoting: "Zum Voting"
@@ -97,19 +97,19 @@ export const texts = {
       subtitle: "Odaberi profil",
     },
     vote: {
-      noStartOrder: "Startni redoslijed još nije postavljen. Admin prvo mora postaviti 26 startnih mjesta.",
+      noStartOrder: "Startni redoslijed još nije postavljen. Admin prvo mora postaviti 25 startnih mjesta.",
       autosaved: "✅ Automatski spremljeno",
       autosaving: "Automatsko spremanje...",
       saveError: "Greška",
     },
     admin: {
       title: "Admin",
-      startOrderIntro: "Postavi startni redoslijed (1–26). Zemlje koje se nisu kvalificirale ostavi prazne.",
+      startOrderIntro: "Postavi startni redoslijed (1–25). Zemlje koje se nisu kvalificirale ostavi prazne.",
       saveStartOrder: "Spremi startni redoslijed",
       enterResults: "Unesi završni poredak",
       openOverview: "Pregled",
       pinSet: "✅ PIN postavljen (provjera se radi na serveru).",
-      startOrderErrorRange: "Startni brojevi moraju biti 1..26.",
+      startOrderErrorRange: "Startni brojevi moraju biti 1..25.",
       startOrderErrorDuplicate: "Pronađeni su dupli startni brojevi.",
       startOrderSaved: "✅ Startni redoslijed spremljen",
       resetDone: "✅ Reset je izvršen",
@@ -118,14 +118,14 @@ export const texts = {
     results: {
       title: "Završni poredak",
       incompleteStartOrder: "Startni redoslijed nije potpuno postavljen. Prvo ga postavi u Adminu.",
-      enterAllRanks: "Molimo unesi poredak za svih 26 finalista.",
+      enterAllRanks: "Molimo unesi poredak za svih 25 finalista.",
       ranksSaved: "✅ Završni poredak spremljen",
       toOverview: "Na pregled",
       finalsCount: "Finalisti"
     },
     overview: {
       title: "Pregled",
-      startOrderMissing: "❌ Startni redoslijed još nije potpuno postavljen (potrebno 26).",
+      startOrderMissing: "❌ Startni redoslijed još nije potpuno postavljen (potrebno 25).",
       ranksMissing: "❌ Završni poredak još nije potpuno unesen.",
       scoreExplainer: "Rezultat = zbroj |tvoj tip (1–3) – ESC bodovi (3/2/1)|. Pobjeđuje najmanji rezultat.",
       toVoting: "Na glasanje"

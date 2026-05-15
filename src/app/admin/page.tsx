@@ -67,9 +67,9 @@ export default function AdminPage() {
     const vals = Object.values(order).filter((v) => v !== "") as number[];
     const set = new Set(vals);
 
-    if (vals.some((v) => v < 1 || v > 26)) return t(lang, "admin.startOrderErrorRange");
+    if (vals.some((v) => v < 1 || v > 25)) return t(lang, "admin.startOrderErrorRange");
     if (set.size !== vals.length) return t(lang, "admin.startOrderErrorDuplicate");
-    if (set.size !== 26) return `${set.size}/26`;
+    if (set.size !== 25) return `${set.size}/25`;
     return null;
   }
 
@@ -169,7 +169,7 @@ export default function AdminPage() {
                         className="input"
                         type="number"
                         min={1}
-                        max={26}
+                        max={25}
                         value={order[c.id]}
                         onChange={(e) =>
                           setOrder((prev) => ({

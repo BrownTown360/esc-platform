@@ -66,12 +66,12 @@ export default function ResultsPage() {
   }
 
   function validateRanks(): string | null {
-    if (finals.length !== 26) return t(lang, "results.incompleteStartOrder");
+    if (finals.length !== 25) return t(lang, "results.incompleteStartOrder");
     const vals = finals.map((c) => ranks[c.id]).filter((v) => v !== "") as number[];
     const set = new Set(vals);
 
-    if (vals.length !== 26) return t(lang, "results.enterAllRanks");
-    if (vals.some((v) => v < 1 || v > 26)) return "1..26";
+    if (vals.length !== 25) return t(lang, "results.enterAllRanks");
+    if (vals.some((v) => v < 1 || v > 25)) return "1..25";
     if (set.size !== vals.length) return "Duplikati";
     return null;
   }
@@ -131,7 +131,7 @@ export default function ResultsPage() {
           </form>
         ) : (
           <>
-            {finals.length !== 26 && (
+            {finals.length !== 25 && (
               <p className="p error">{t(lang, "results.incompleteStartOrder")}</p>
             )}
 
@@ -157,7 +157,7 @@ export default function ResultsPage() {
                           className="input"
                           type="number"
                           min={1}
-                          max={26}
+                          max={25}
                           value={ranks[c.id]}
                           onChange={(e) =>
                             setRanks((prev) => ({

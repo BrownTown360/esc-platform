@@ -16,14 +16,14 @@ export async function POST(req: Request) {
   const values = Object.values(body.rankByCountryId);
   const set = new Set(values);
 
-  if (values.some(v => v < 1 || v > 26)) {
-    return NextResponse.json({ error: "Ränge müssen 1..26 sein." }, { status: 400 });
+  if (values.some(v => v < 1 || v > 25)) {
+    return NextResponse.json({ error: "Ränge müssen 1..25 sein." }, { status: 400 });
   }
   if (set.size !== values.length) {
     return NextResponse.json({ error: "Doppelte Ränge gefunden." }, { status: 400 });
   }
-  if (set.size !== 26) {
-    return NextResponse.json({ error: `Es wurden ${set.size} Ränge vergeben – erwartet: 26.` }, { status: 400 });
+  if (set.size !== 25) {
+    return NextResponse.json({ error: `Es wurden ${set.size} Ränge vergeben – erwartet: 25.` }, { status: 400 });
   }
 
   for (const [countryId, esc_rank] of Object.entries(body.rankByCountryId)) {
