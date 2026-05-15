@@ -31,7 +31,7 @@ export default function VotePage() {
     [countries]
   );
 
-  const canVote = finals.length === 26;
+  const canVote = finals.length === 25;
 
   const counters = useMemo(() => {
     const c = { one: 0, two: 0, three: 0 };
@@ -397,7 +397,7 @@ export default function VotePage() {
               <span className="pill">1={counters.one}×</span>
               <span className="pill">2={counters.two}×</span>
               <span className="pill">3={counters.three}×</span>
-              <span className="hint">{t(lang, "common.ideal")}: 1=8×, 2=8×, 3=9×</span>
+              <span className="hint">{t(lang, "common.ideal")}: 1=9×, 2=8×, 3=8×</span>
             </div>
 
             <div>

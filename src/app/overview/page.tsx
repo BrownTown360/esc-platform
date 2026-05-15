@@ -28,8 +28,8 @@ export default function OverviewPage() {
     [countries]
   );
 
-  const hasStartOrder = finals.length === 26;
-  const hasRanks = finals.filter((c) => c.esc_rank !== null).length === 26;
+  const hasStartOrder = finals.length === 25;
+  const hasRanks = finals.filter((c) => c.esc_rank !== null).length === 25;
 
   const escPoints = useMemo(() => {
     const map: Record<number, 1 | 2 | 3> = {};
